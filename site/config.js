@@ -1,5 +1,5 @@
 /* =========================================================================
-   ELLE Bouskoura — Pink Friday 2026
+   ELLE Bouskoura — Offre de fin d'année 2026
    CONFIGURATION UNIQUE — c'est le SEUL fichier à modifier pour brancher
    le formulaire, le pixel et WhatsApp. Utilisé par index, merci et admin.
    ========================================================================= */
@@ -19,10 +19,10 @@ window.ELLE_CONFIG = {
   gaMeasurementId: "",
 
   /* Campagne */
-  source:   "landing-pink-friday-elle-bouskoura",
-  campaign: "Pink Friday 2026",
-  offre:    "Pink Friday",
+  source:   "landing-fin-annee-elle-bouskoura",
+  campaign: "Fin d'année 2026",
+  offre:    "Offre fin d'année 6 500 DH",
 
-  /* Fin de l'offre — sert au compte à rebours (heure du Maroc) */
-  finOffre: "2026-11-30T23:59:59+00:00"
+  /* Fin de l'offre (information) */
+  finOffre: "2026-12-30T23:59:59+00:00"
 };

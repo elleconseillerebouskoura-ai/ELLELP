@@ -46,8 +46,8 @@ h1 span{color:var(--rose);}
   <div class="carte">
     <span class="script" aria-hidden="true">Merci</span>
     <h1>Votre demande est <span>envoyée</span></h1>
-    <p>Confirmez maintenant sur WhatsApp : notre équipe vous recontacte pour vous présenter l'offre Pink Friday et réserver votre place.</p>
-    <div class="recap" id="recap"><dl><dt>Offre</dt><dd id="r-offre">Pink Friday</dd><dt>Nom</dt><dd id="r-nom">—</dd><dt>Tél.</dt><dd id="r-tel">—</dd></dl></div>
+    <p>Confirmez maintenant sur WhatsApp : notre équipe vous recontacte pour finaliser votre inscription à l'offre de fin d'année.</p>
+    <div class="recap" id="recap"><dl><dt>Offre</dt><dd id="r-offre">Fin d'année : 6 500 DH, 15 mois</dd><dt>Nom</dt><dd id="r-nom">—</dd><dt>Tél.</dt><dd id="r-tel">—</dd></dl></div>
     <a class="btn" id="btn-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.08.89.84-3-.2-.31a8.2 8.2 0 1 1 6.94 3.75zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.37-1.7-.14-.24-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.57.12.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>Confirmer sur WhatsApp</a>
     <p class="compte" id="compte">Ouverture de WhatsApp dans <b id="secondes">3</b> s…</p>
     <p class="aide">WhatsApp ne s'ouvre pas ? Appelez le <a href="tel:+212709680532">07 09 68 05 32</a> ou <a id="lien-direct" href="#" target="_blank" rel="noopener">écrivez-nous directement</a>.</p>
@@ -79,13 +79,12 @@ h1 span{color:var(--rose);}
   var l=null;try{l=JSON.parse(sessionStorage.getItem('elle_lead_confirm')||'null');}catch(e){}
   if(l&&l.event_id){
     var deja=false;try{deja=sessionStorage.getItem('elle_conv_'+l.event_id)==='1';}catch(e){}
-    if(!deja){pixel('Lead',{content_name:(C.offre||'Pink Friday')+(l.formule?' '+l.formule:'')},l.event_id);try{sessionStorage.setItem('elle_conv_'+l.event_id,'1');}catch(e){}}
+    if(!deja){pixel('Lead',{content_name:C.offre||"Offre fin d'année 6 500 DH",value:6500,currency:'MAD'},l.event_id);try{sessionStorage.setItem('elle_conv_'+l.event_id,'1');}catch(e){}}
     document.getElementById('r-nom').textContent=l.full_name||'—';
-    if(l.formule)document.getElementById('r-offre').textContent='Pink Friday, '+(l.formule==='Duo'?'à deux':'seule');
     document.getElementById('r-tel').textContent=l.phone||'—';
     document.getElementById('recap').classList.add('on');
   }
-  var msg="Bonjour l'équipe ELLE,\n\nJe souhaite profiter de l'offre Pink Friday"+(l&&l.formule?" ("+(l.formule==='Duo'?'à deux':'seule')+")":"")+".\n\n"+(l?"Nom : "+l.full_name+"\nTéléphone : "+(l.phone||"—")+"\n\n":"")+"Pouvez-vous me recontacter ?";
+  var msg="Bonjour l'équipe ELLE,\n\nJe souhaite profiter de l'offre de fin d'année : 6 500 DH pour 12 mois + 3 mois offerts.\n\n"+(l?"Nom : "+l.full_name+"\nTéléphone : "+(l.phone||"—")+"\n\n":"")+"Pouvez-vous me recontacter ?";
   var url='https://wa.me/'+C.whatsappNumber+'?text='+encodeURIComponent(msg);
   var btn=document.getElementById('btn-wa');btn.setAttribute('href',url);
   document.getElementById('lien-direct').setAttribute('href','https://wa.me/'+C.whatsappNumber);

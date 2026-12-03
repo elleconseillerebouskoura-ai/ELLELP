@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Admin — ELLE Bouskoura Pink Friday</title>
+<title>Admin — ELLE Bouskoura Offre fin d'année</title>
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#050505">
 <link rel="icon" href="/favicon.png" type="image/png">
@@ -160,7 +160,7 @@ tr:hover td{background:rgba(238,82,155,.035);}
   <div class="login__carte">
     <img src="/img/logo-elle-compact.webp" alt="ELLE" width="300" height="128">
     <h1>Espace admin</h1>
-    <p>Pink Friday 2026 · Statistiques &amp; leads</p>
+    <p>Offre fin d'année 2026 · Statistiques &amp; leads</p>
     <form id="form-login" autocomplete="on">
       <label for="mdp">Mot de passe</label>
       <input class="champ" type="password" id="mdp" name="password" autocomplete="current-password" required>
@@ -179,7 +179,7 @@ tr:hover td{background:rgba(238,82,155,.035);}
   <header class="tete">
     <div class="wrap tete__in">
       <img src="/img/logo-elle-compact.webp" alt="ELLE" width="300" height="128">
-      <span class="tete__titre">Admin · Pink Friday</span>
+      <span class="tete__titre">Admin · Offre fin d'année</span>
       <span class="demo" id="tag-demo" hidden>Démo</span>
       <span class="tete__esp"></span>
       <span class="tete__maj" id="maj"></span>
@@ -238,7 +238,7 @@ tr:hover td{background:rgba(238,82,155,.035);}
       <p class="compteur" id="compteur"></p>
     </section>
   </main>
-  <p class="pied-admin">ELLE Bouskoura · Pink Friday 2026 · Données : Google Sheet</p>
+  <p class="pied-admin">ELLE Bouskoura · Offre fin d'année 2026 · Données : Google Sheet</p>
 </div>
 
 <div class="bulle" id="bulle" hidden></div>
@@ -435,7 +435,7 @@ tr:hover td{background:rgba(238,82,155,.035);}
     var liste=leadsFiltres(), statuts=etat.data.statuts||[];
     if(!liste.length){ $('t-leads').innerHTML='<tr><td colspan="6" class="vide">Aucun lead pour le moment.</td></tr>'; $('compteur').textContent=''; return; }
     $('t-leads').innerHTML=liste.map(function(l){
-      var wa='https://wa.me/'+String(l.tel).replace(/\D/g,'')+'?text='+encodeURIComponent("Bonjour "+String(l.nom).split(' ')[0]+", c'est l'équipe ELLE Bouskoura 👋 Merci pour votre demande pour l'offre Pink Friday.");
+      var wa='https://wa.me/'+String(l.tel).replace(/\D/g,'')+'?text='+encodeURIComponent("Bonjour "+String(l.nom).split(' ')[0]+", c'est l'équipe ELLE Bouskoura 👋 Merci pour votre demande pour l'offre de fin d'année (6 500 DH, 15 mois).");
       var src=[l.utm_source||'direct',l.utm_campaign].filter(Boolean).join(' · ');
       return '<tr data-id="'+esc(l.id)+'">'+
         '<td class="t-date" data-l="Date">'+esc(l.date)+'</td>'+
