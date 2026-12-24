@@ -9,51 +9,51 @@
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <script src="/config.js"></script>
 <style>
-:root{--rose:#ee529b;--rose-pale:#f8bfd9;--or:#e2b48c;--trait:rgba(238,82,155,.35);--texte:#e7e1e4;--texte-doux:#a59ca1;}
-*,*::before,*::after{box-sizing:border-box;}
-html{background:#000;-webkit-text-size-adjust:100%;}
-body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:#000;color:var(--texte);font-family:'Montserrat','Segoe UI',Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;}
-a{color:inherit;}
-:focus-visible{outline:2px solid var(--rose-pale);outline-offset:3px;}
-.haut{padding:18px clamp(18px,4vw,48px);border-bottom:1px solid rgba(255,255,255,.1);}
-.haut img{height:44px;width:auto;}
-.centre{flex:1;display:grid;place-items:center;padding:36px 18px 56px;}
-.carte{width:100%;max-width:520px;text-align:center;background:#151113;border:1px solid var(--trait);border-radius:20px;padding:clamp(28px,5vw,44px) clamp(20px,4vw,40px);}
-.script{display:block;font-family:'Allura',cursive;font-size:66px;line-height:1;color:var(--rose);}
-h1{margin:4px 0 12px;color:#fff;font-weight:800;font-size:clamp(26px,6vw,34px);line-height:1.05;text-transform:uppercase;letter-spacing:-.01em;}
-h1 span{color:var(--rose);}
-.carte > p{margin:0 auto 22px;max-width:38ch;font-size:15px;}
-.recap{display:none;margin:0 0 22px;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.1);text-align:left;font-size:14px;}
-.recap.on{display:block;}
-.recap dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;}
-.recap dt{color:var(--or);font-weight:600;}
-.recap dd{margin:0;color:#fff;}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:14px 24px;border-radius:999px;background:#25D366;color:#06210f;font-weight:700;font-size:16px;text-decoration:none;}
-.btn svg{width:22px;height:22px;fill:currentColor;}
-.compte{margin:14px 0 0;font-size:13px;color:var(--texte-doux);}
-.compte b{color:#fff;}
-.aide{margin:22px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);font-size:13.5px;color:var(--texte-doux);}
-.aide a{color:var(--or);font-weight:600;white-space:nowrap;}
-.pied{padding:18px;text-align:center;font-size:12px;color:var(--texte-doux);}
+:root{--noir:#0b090a;--rose:#ea0c93;--rose2:#ff4fb0;--creme:#f6f1ee;--doux:#bfb4b9;--trait:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--noir);-webkit-text-size-adjust:100%}
+body{min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(110% 460px at 50% 0,rgba(234,12,147,.22),rgba(234,12,147,0) 70%),var(--noir);color:var(--creme);font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}img{display:block}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.haut{display:flex;align-items:center;height:54px;padding:0 18px;border-bottom:1px solid var(--trait)}
+.haut img{height:30px;width:auto}
+.centre{flex:1;display:grid;place-items:center;padding:26px 18px 34px}
+.carte{width:100%;max-width:460px;text-align:center}
+.equipe{display:flex;justify-content:center;margin-bottom:16px}
+.equipe img{width:68px;height:68px;border-radius:50%;object-fit:cover;border:3px solid var(--noir);margin-left:-14px}
+.equipe img:first-child{margin-left:0}
+h1{font-size:clamp(27px,7.6vw,38px);font-weight:900;line-height:1.1;letter-spacing:-.012em;text-wrap:balance;overflow-wrap:anywhere}
+h1 span{color:var(--rose2)}
+.carte>p{margin-top:12px;font-size:15.5px;font-weight:500;color:#e6dde1;text-wrap:pretty}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:60px;margin-top:20px;padding:0 20px;border-radius:14px;background:#25D366;color:#06210f;font-weight:800;font-size:17px;line-height:1.1;text-decoration:none}
+.btn svg{width:23px;height:23px;fill:currentColor;flex:none}
+.carte>.compte{margin-top:10px;font-size:13.5px;color:var(--doux)}.compte b{color:#fff}
+.recap{display:none;margin-top:20px;padding:14px 16px;border-radius:14px;border:1px solid var(--trait);background:rgba(255,255,255,.05);text-align:left;font-size:14.5px}
+.recap.on{display:block}
+.recap dl{display:grid;grid-template-columns:auto 1fr;gap:5px 16px}
+.recap dt{color:var(--doux);font-weight:500}.recap dd{font-weight:700;color:#fff;text-align:right;overflow-wrap:anywhere}
+.termine .offre{display:none}
+.carte>.aide{margin-top:18px;font-size:13.5px;color:var(--doux)}.aide a{color:#fff;font-weight:700;text-underline-offset:3px}.aide a[href^=tel]{white-space:nowrap}
+.pied{padding:16px 18px 20px;text-align:center;font-size:12px;color:var(--doux)}
 </style>
 </head>
 <body>
 <header class="haut"><a href="/" aria-label="Retour à l'offre"><img src="/img/logo-elle-compact.webp" alt="ELLE Ladies Fitness Club" width="300" height="128"></a></header>
 <main class="centre">
   <div class="carte">
-    <span class="script" aria-hidden="true">Merci</span>
-    <h1>Votre demande est <span>envoyée</span></h1>
-    <p>Confirmez maintenant sur WhatsApp : notre équipe vous recontacte pour finaliser votre inscription à l'offre de fin d'année.</p>
-    <div class="recap" id="recap"><dl><dt>Offre</dt><dd id="r-offre">Fin d'année : 6 500 DH, 15 mois</dd><dt>Nom</dt><dd id="r-nom">—</dd><dt>Tél.</dt><dd id="r-tel">—</dd></dl></div>
+    <div class="equipe" aria-hidden="true"><img src="/img/visage-1.webp" alt="" width="180" height="180"><img src="/img/visage-2.webp" alt="" width="180" height="180"><img src="/img/visage-3.webp" alt="" width="180" height="180"></div>
+    <h1>Merci<span id="m-nom"></span>, votre demande est envoyée</h1>
+    <p>Pour une réponse plus rapide, écrivez-nous maintenant sur WhatsApp : votre message est déjà prêt.</p>
     <a class="btn" id="btn-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.08.89.84-3-.2-.31a8.2 8.2 0 1 1 6.94 3.75zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.37-1.7-.14-.24-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.57.12.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>Confirmer sur WhatsApp</a>
-    <p class="compte" id="compte">Ouverture de WhatsApp dans <b id="secondes">3</b> s…</p>
-    <p class="aide">WhatsApp ne s'ouvre pas ? Appelez le <a href="tel:+212709680532">07 09 68 05 32</a> ou <a id="lien-direct" href="#" target="_blank" rel="noopener">écrivez-nous directement</a>.</p>
+    <p class="compte" id="compte">Ouverture de WhatsApp dans <b id="secondes">3</b> s…</p>
+    <div class="recap" id="recap"><dl><dt class="offre">Offre</dt><dd class="offre" id="r-offre">6 500 DH pour 15 mois</dd><dt>Prénom</dt><dd id="r-nom">—</dd><dt>WhatsApp</dt><dd id="r-tel">—</dd></dl></div>
+    <p class="aide">WhatsApp ne s’ouvre pas ? Appelez le <a href="tel:+212709680532">07 09 68 05 32</a> ou <a id="lien-direct" href="#" target="_blank" rel="noopener">écrivez-nous directement</a>.</p>
   </div>
 </main>
-<footer class="pied">© 2026 ELLE Bouskoura · <a href="/politique-de-confidentialite.html">Politique de confidentialité</a></footer>
+<footer class="pied">© 2026 ELLE Ladies Fitness Club · <a href="/politique-de-confidentialite">Politique de confidentialité</a></footer>
 <script>
 (function(){
   "use strict";
@@ -81,10 +81,12 @@ h1 span{color:var(--rose);}
     var deja=false;try{deja=sessionStorage.getItem('elle_conv_'+l.event_id)==='1';}catch(e){}
     if(!deja){pixel('Lead',{content_name:C.offre||"Offre fin d'année 6 500 DH",value:6500,currency:'MAD'},l.event_id);try{sessionStorage.setItem('elle_conv_'+l.event_id,'1');}catch(e){}}
     document.getElementById('r-nom').textContent=l.full_name||'—';
-    document.getElementById('r-tel').textContent=l.phone||'—';
+    document.getElementById('r-tel').textContent=(l.phone||'—').replace(/^\+212(\d)(\d\d)(\d\d)(\d\d)(\d\d)$/,'0$1 $2 $3 $4 $5');
+    if(l.full_name)document.getElementById('m-nom').textContent=' '+l.full_name;
     document.getElementById('recap').classList.add('on');
   }
-  var msg="Bonjour l'équipe ELLE,\n\nJe souhaite profiter de l'offre de fin d'année : 6 500 DH pour 12 mois + 3 mois offerts.\n\n"+(l?"Nom : "+l.full_name+"\nTéléphone : "+(l.phone||"—")+"\n\n":"")+"Pouvez-vous me recontacter ?";
+  var fini=Date.now()>Date.parse('2026-12-30T23:59:59+01:00');if(fini)document.documentElement.classList.add('termine');
+  var msg="Bonjour l'équipe ELLE,\n\n"+(fini?"Je souhaite connaître vos offres du moment.":"Je souhaite profiter de l'offre de fin d'année : 6 500 DH au lieu de 7 500 DH, 15 mois (12 + 3 offerts).")+"\n\n"+(l?"Prénom : "+l.full_name+"\nTéléphone : "+(l.phone||"—")+"\n\n":"")+"Pouvez-vous me recontacter ?";
   var url='https://wa.me/'+C.whatsappNumber+'?text='+encodeURIComponent(msg);
   var btn=document.getElementById('btn-wa');btn.setAttribute('href',url);
   document.getElementById('lien-direct').setAttribute('href','https://wa.me/'+C.whatsappNumber);
