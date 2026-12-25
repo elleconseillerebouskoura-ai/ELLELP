@@ -85,7 +85,7 @@ h1 span{color:var(--rose2)}
     if(l.full_name)document.getElementById('m-nom').textContent=' '+l.full_name;
     document.getElementById('recap').classList.add('on');
   }
-  var fini=Date.now()>Date.parse('2026-12-30T23:59:59+01:00');if(fini)document.documentElement.classList.add('termine');
+  var fini=Date.now()>Date.parse('2026-12-30T23:59:59+00:00');if(fini)document.documentElement.classList.add('termine');
   var msg="Bonjour l'équipe ELLE,\n\n"+(fini?"Je souhaite connaître vos offres du moment.":"Je souhaite profiter de l'offre de fin d'année : 6 500 DH au lieu de 7 500 DH, 15 mois (12 + 3 offerts).")+"\n\n"+(l?"Prénom : "+l.full_name+"\nTéléphone : "+(l.phone||"—")+"\n\n":"")+"Pouvez-vous me recontacter ?";
   var url='https://wa.me/'+C.whatsappNumber+'?text='+encodeURIComponent(msg);
   var btn=document.getElementById('btn-wa');btn.setAttribute('href',url);

@@ -581,7 +581,7 @@ figure img{width:100%;height:100%;object-fit:cover}
   }
 
   /* ---------- Compte à rebours : fin de l'offre le 30 décembre 2026 à 23 h 59 (heure du Maroc) ---------- */
-  var FIN=Date.parse('2026-12-30T23:59:59+01:00'),boiteCr=$('rebours');
+  var FIN=Date.parse('2026-12-30T23:59:59+00:00'),boiteCr=$('rebours');
   function deux(n){return (n<10?'0':'')+n;}
   function offreTerminee(){
     document.documentElement.classList.add('termine');
